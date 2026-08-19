@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#075f46">
+  <title>SAPA Lost & Found</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body data-page="login">
+  <main class="login-showcase">
+    <section class="login-board" aria-label="SAPA Lost and Found login">
+      <section class="login-hero">
+        <div class="hero-sheen"></div>
+        <div class="hero-orbit orbit-one"></div>
+        <div class="hero-orbit orbit-two"></div>
+        <div class="hero-spark s1"></div><div class="hero-spark s2"></div><div class="hero-spark s3"></div><div class="hero-spark s4"></div><div class="hero-spark s5"></div>
+
+        <div class="hero-objects" aria-hidden="true">
+          <span class="object wallet"><i class="fa-solid fa-wallet"></i></span>
+          <span class="object key"><i class="fa-solid fa-key"></i></span>
+          <span class="object phone"><i class="fa-solid fa-mobile-screen-button"></i></span>
+          <span class="object glasses"><i class="fa-solid fa-glasses"></i></span>
+          <span class="object backpack"><i class="fa-solid fa-school"></i></span>
+          <span class="object idcard"><i class="fa-solid fa-id-card"></i></span>
+          <span class="object headphones"><i class="fa-solid fa-headphones"></i></span>
+          <span class="object umbrella"><i class="fa-solid fa-umbrella"></i></span>
+          <span class="object tote"><i class="fa-solid fa-bag-shopping"></i></span>
+        </div>
+
+        <div class="hero-content">
+          <div class="hero-brand">
+            <div class="hero-logo"><img src="images/sapa.png" alt="ตราสภานักเรียน"></div>
+            <div class="hero-brand-copy"><b>SAPA LOST &amp; FOUND</b><span>สภานักเรียนโรงเรียนบางสะพานวิทยา</span></div>
+            <span class="live-pill"><i></i> ระบบสภานักเรียน</span>
+          </div>
+
+          <div class="hero-copy">
+            <h1>ของหาย<br><span>เราช่วยกันหา</span></h1>
+            <p>ระบบ Lost &amp; Found ของสภานักเรียน<br>แจ้งของหาย แจ้งของที่พบ<br>และติดตามสถานะได้ในที่เดียว</p>
+            <div class="hero-pills">
+              <span><i class="fa-solid fa-wand-magic-sparkles"></i> Matching อัตโนมัติ</span>
+              <span><i class="fa-solid fa-shield-halved"></i> ควบคุมสิทธิ์การเข้าถึง</span>
+            </div>
+            <div class="hero-trust-row"><span><i class="fa-solid fa-shield-heart"></i> ดูแลโดยสภานักเรียน</span><span><i class="fa-solid fa-bolt"></i> แจ้งเตือนรวดเร็ว</span></div>
+          </div>
+        </div>
+
+        <div class="hero-wave" aria-hidden="true"></div>
+      </section>
+
+      <section class="login-side">
+        <div class="login-glow"></div>
+        <div class="login-card-pro">
+          <div class="login-card-accent" aria-hidden="true"></div>
+          <div class="login-status"><span class="status-dot"></span> SAPA SERVICE</div>
+          <div class="mobile-brand-only">
+            <img src="images/sapa.png" alt="ตราสภานักเรียน">
+            <div><b>SAPA LOST &amp; FOUND</b><small>สภานักเรียนโรงเรียนบางสะพานวิทยา</small></div>
+          </div>
+
+          <div class="login-heading">
+            <span class="sparkle-mark">✦</span>
+            <div>
+              <h2>ยินดีต้อนรับ</h2>
+              <p>กรอกรหัสผู้ใช้และ PIN เพื่อเข้าสู่ระบบ</p>
+            </div>
+          </div>
+
+          <label class="pro-field" for="loginId">รหัสผู้ใช้ / เลขประจำตัว</label>
+          <div class="pro-input-wrap">
+            <i class="fa-solid fa-id-card"></i>
+            <input id="loginId" type="text" autocomplete="username" maxlength="40" placeholder="กรอกรหัสผู้ใช้" onkeydown="if(event.key==='Enter')document.getElementById('loginPin').focus()">
+          </div>
+
+          <label class="pro-field" for="loginPin">PIN</label>
+          <div class="pro-input-wrap">
+            <i class="fa-solid fa-lock"></i>
+            <input id="loginPin" type="password" inputmode="numeric" autocomplete="current-password" maxlength="8" placeholder="กรอก PIN" onkeydown="if(event.key==='Enter')handleLogin()">
+            <button type="button" class="pin-peek-pro" aria-label="แสดงหรือซ่อน PIN" onclick="togglePinVisibility()"><i class="fa-regular fa-eye"></i></button>
+          </div>
+
+          <button class="login-button-pro" onclick="handleLogin()"><span>เข้าสู่ระบบ</span><i class="fa-solid fa-arrow-right"></i></button>
+          <p class="mock-note"><i class="fa-solid fa-shield-halved"></i> ข้อมูลบัญชีและสิทธิ์ตรวจสอบผ่านระบบส่วนกลาง</p>
+        </div>
+      </section>
+    </section>
+  </main>
+  <script src="config.js"></script><script src="app.js"></script>
+</body>
+</html>

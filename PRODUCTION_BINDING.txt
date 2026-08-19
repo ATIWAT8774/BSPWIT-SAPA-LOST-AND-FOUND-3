@@ -1,0 +1,20 @@
+SAPA Lost & Found v13 — Bound Production Build
+
+Configured:
+- Existing Google Apps Script Web App /exec URL is already set in LostandFound-_V2/config.js.
+- Evidence Drive Folder is configured only in google-apps-script/Code.gs and copied to Script Properties by setupProduction().
+- Drive Folder ID is not present anywhere in the frontend.
+
+Security hardening:
+- setupProduction() requires the evidence folder General access to be Restricted/Private.
+- Public GET response only returns {ok:true}.
+- Frontend production errors do not expose config.js, Apps Script setup steps, localhost, Sheet names, or internal Google service errors.
+- PIN hashes/salts, Spreadsheet ID, evidence file IDs, and Drive Folder ID remain server-side.
+
+Deploy:
+1. Set the Google Drive evidence folder General access to Restricted.
+2. Replace the Apps Script project Code.gs with google-apps-script/Code.gs from this package.
+3. Run setupProduction from the Google Sheet-bound Apps Script project.
+4. Run promptBootstrapAdmin only if the first admin has not been created yet.
+5. Deploy > Manage deployments > select the current Web App > Edit > New version > Deploy.
+6. Upload LostandFound-_V2 to your HTTPS web hosting.
